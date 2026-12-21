@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="299" viewBox="0 0 900 299" role="img" aria-label="Technical Stack Matrix">
+  
+  <rect x="1" y="1" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="14" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">01</text>
+  <text x="33" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// CLOUD &amp; ORCHESTRATION</text>
+  <line x1="14" y1="36" x2="276" y2="36" stroke="#232a38" stroke-width="1" />
+  <rect x="14" y="50" width="151" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="89.5" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Kubernetes (GKE/RKE2)</text>
+  <rect x="172" y="50" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="199.5" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Docker</text>
+  <rect x="14" y="79" width="106" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="67.0" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Docker Compose</text>
+  <rect x="127" y="79" width="42" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="148.0" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Helm</text>
+  <rect x="176" y="79" width="74" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="213.0" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Terraform</text>
+  <rect x="14" y="108" width="93" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="60.5" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Google Cloud</text>
+  <rect x="114" y="108" width="35" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="131.5" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">AWS</text>
+  <rect x="156" y="108" width="100" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="206.0" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Alibaba Cloud</text>
+  <rect x="306" y="1" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="319" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fbbf24">02</text>
+  <text x="338" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// CI/CD &amp; GITOPS</text>
+  <line x1="319" y1="36" x2="581" y2="36" stroke="#232a38" stroke-width="1" />
+  <rect x="319" y="50" width="106" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="372.0" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">GitHub Actions</text>
+  <rect x="432" y="50" width="74" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="469.0" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">GitLab CI</text>
+  <rect x="319" y="79" width="61" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="349.5" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Jenkins</text>
+  <rect x="387" y="79" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="414.5" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">ArgoCD</text>
+  <rect x="449" y="79" width="74" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="486.0" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">SonarQube</text>
+  <rect x="319" y="108" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="346.5" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">TFLint</text>
+  <rect x="381" y="108" width="119" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="440.5" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Declarative YAML</text>
+  <rect x="611" y="1" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="624" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">03</text>
+  <text x="643" y="25" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// NETWORKING &amp; EDGE</text>
+  <line x1="624" y1="36" x2="886" y2="36" stroke="#232a38" stroke-width="1" />
+  <rect x="624" y="50" width="132" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="690.0" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">NGINX (LB/Ingress)</text>
+  <rect x="763" y="50" width="80" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="803.0" y="64.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Cloudflare</text>
+  <rect x="624" y="79" width="87" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="667.5" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Certbot TLS</text>
+  <rect x="718" y="79" width="74" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="755.0" y="93.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">VPC &amp; ALB</text>
+  <rect x="624" y="108" width="93" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="670.5" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">SSM Zero-SSH</text>
+  <rect x="724" y="108" width="100" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="774.0" y="122.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Reverse Proxy</text>
+  <rect x="1" y="158" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="14" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fbbf24">04</text>
+  <text x="33" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// OBSERVABILITY &amp; SEC</text>
+  <line x1="14" y1="193" x2="276" y2="193" stroke="#232a38" stroke-width="1" />
+  <rect x="14" y="207" width="80" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="54.0" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Prometheus</text>
+  <rect x="101" y="207" width="61" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="131.5" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Grafana</text>
+  <rect x="169" y="207" width="42" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="190.0" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Loki</text>
+  <rect x="14" y="236" width="74" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="51.0" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">ELK Stack</text>
+  <rect x="95" y="236" width="80" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="135.0" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">CloudWatch</text>
+  <rect x="14" y="265" width="48" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="38.0" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Trivy</text>
+  <rect x="69" y="265" width="68" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="103.0" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Keycloak</text>
+  <rect x="144" y="265" width="93" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="190.5" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">OAuth2-Proxy</text>
+  <rect x="306" y="158" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="319" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399">05</text>
+  <text x="338" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// LANGUAGES &amp; BACKEND</text>
+  <line x1="319" y1="193" x2="581" y2="193" stroke="#232a38" stroke-width="1" />
+  <rect x="319" y="207" width="42" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="340.0" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Java</text>
+  <rect x="368" y="207" width="87" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="411.5" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Spring Boot</text>
+  <rect x="462" y="207" width="29" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="476.5" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Go</text>
+  <rect x="319" y="236" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="346.5" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Python</text>
+  <rect x="381" y="236" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="408.5" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Django</text>
+  <rect x="443" y="236" width="61" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="473.5" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Node.js</text>
+  <rect x="319" y="265" width="42" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="340.0" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Bash</text>
+  <rect x="368" y="265" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="395.5" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Groovy</text>
+  <rect x="430" y="265" width="42" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="451.0" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Ruby</text>
+  <rect x="611" y="158" width="288" height="140" rx="10" fill="#0f1218" stroke="#262e3d" stroke-width="1.15" />
+  <text x="624" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#fbbf24">06</text>
+  <text x="643" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#f8fafc">// FRONTEND &amp; DATABASES</text>
+  <line x1="624" y1="193" x2="886" y2="193" stroke="#232a38" stroke-width="1" />
+  <rect x="624" y="207" width="48" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="648.0" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">React</text>
+  <rect x="679" y="207" width="93" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="725.5" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">React Native</text>
+  <rect x="779" y="207" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="806.5" y="221.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Vue.js</text>
+  <rect x="624" y="236" width="80" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="664.0" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">JavaScript</text>
+  <rect x="711" y="236" width="80" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="751.0" y="250.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">PostgreSQL</text>
+  <rect x="624" y="265" width="87" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="667.5" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">MySQL / RDS</text>
+  <rect x="718" y="265" width="48" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="742.0" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">Redis</text>
+  <rect x="773" y="265" width="55" height="22" rx="5" fill="#1b2230" stroke="#2c3649" stroke-width="1" />
+  <text x="800.5" y="279.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#e2e8f0">MS SQL</text>
+</svg>
