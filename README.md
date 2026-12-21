@@ -60,9 +60,16 @@ Digital Technology &amp; IT graduate (**GPAX 3.91**) focused on reliable infrast
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <strong>Water Bill Management Platform</strong>
-      &nbsp;<code>2025</code> <code>Full-Stack</code> <code>Mobile</code><br />
-      <sub>Community utility platform built in 3 months: RESTful backend APIs in <strong>Java Spring Boot</strong>, cross-platform mobile client in <strong>React Native</strong>, and relational schema design on <strong>Microsoft SQL Server</strong>.</sub>
+      <strong><a href="https://github.com/peeraphatphuthong/namjai-water-platform">namjai-water-platform</a></strong>
+      &nbsp;<code>Spring Boot 3</code> <code>React Native</code> <code>PostgreSQL</code> <code>CI/CD</code><br />
+      <sub>Production-Grade Community Water Utility Mobile App &amp; Billing Platform</sub>
+      <br /><br />
+      <ul>
+        <li>Monorepo refactoring a legacy utility project into a production-ready <strong>Java 17 / Spring Boot 3.3</strong> API (<strong>PostgreSQL 16</strong> + <strong>Flyway</strong> migrations) and a 4-role <strong>Expo React Native (TypeScript)</strong> mobile app (Member, Officer, Head Officer, Technician).</li>
+        <li>Hardened stateless <strong>JWT + rotating refresh tokens</strong>, BCrypt password hashing, <code>@PreAuthorize</code> RBAC, single-use OTP recovery, server-side <code>BigDecimal</code> tiered tariff calculation, and idempotent daily overdue penalty scheduling (<code>Asia/Bangkok</code>).</li>
+        <li>Non-root multi-stage <strong>Docker</strong> containerization, RFC 7807 error handling, OpenAPI/Swagger, Actuator health checks, and <strong>GitHub Actions CI</strong> running JUnit 5/Testcontainers integration tests, <strong>Trivy</strong> container scans, TypeScript, ESLint, and Jest.</li>
+      </ul>
+      <sub><code>Java 17</code> · <code>Spring Boot 3</code> · <code>PostgreSQL 16</code> · <code>Flyway</code> · <code>React Native (Expo)</code> · <code>TypeScript</code> · <code>Docker</code> · <code>GitHub Actions</code> · <code>Trivy</code></sub>
     </td>
   </tr>
 </table>
