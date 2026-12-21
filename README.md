@@ -6,13 +6,13 @@
 
 <p align="left">
   <code>&gt; connect:</code>&nbsp;
+  <a href="https://peeraphatphuthong.github.io"><strong>peeraphatphuthong.github.io</strong></a>
+  &nbsp;<code>|</code>&nbsp;
   <a href="mailto:peeraphat.phuthong@gmail.com"><strong>peeraphat.phuthong@gmail.com</strong></a>
   &nbsp;<code>|</code>&nbsp;
-  <a href="https://www.linkedin.com/in/peeraphat-phuthong-018927430/"><strong>linkedin/peeraphat-phuthong</strong></a>
+  <a href="https://www.linkedin.com/in/peeraphat-phuthong-018927430/"><strong>linkedin</strong></a>
   &nbsp;<code>|</code>&nbsp;
   <code>Bangkok, TH</code>
-  &nbsp;<code>|</code>&nbsp;
-  <code>DevOps · Cloud · SWE</code>
 </p>
 
 ---
