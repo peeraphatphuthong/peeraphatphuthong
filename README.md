@@ -10,9 +10,9 @@
   &nbsp;<code>|</code>&nbsp;
   <a href="https://www.linkedin.com/in/peeraphat-phuthong-018927430/"><strong>linkedin/peeraphat-phuthong</strong></a>
   &nbsp;<code>|</code>&nbsp;
-  <code>Bangkok, TH (UTC+7)</code>
+  <code>Bangkok, TH</code>
   &nbsp;<code>|</code>&nbsp;
-  <code>Open to DevOps / Cloud / SWE Roles</code>
+  <code>DevOps · Cloud · SWE</code>
 </p>
 
 ---
@@ -61,7 +61,7 @@ Digital Technology &amp; IT graduate (**GPAX 3.91**) focused on reliable infrast
   <tr>
     <td colspan="2" valign="top">
       <strong>Water Bill Management Platform</strong>
-      &nbsp;<code>2025</code> <code>Full-Stack</code> <code>Mobile</code> —
+      &nbsp;<code>2025</code> <code>Full-Stack</code> <code>Mobile</code><br />
       <sub>Community utility platform built in 3 months: RESTful backend APIs in <strong>Java Spring Boot</strong>, cross-platform mobile client in <strong>React Native</strong>, and relational schema design on <strong>Microsoft SQL Server</strong>.</sub>
     </td>
   </tr>
